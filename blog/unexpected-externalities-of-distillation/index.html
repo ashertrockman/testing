@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Antidistillation preserves AI openness, originality, and safety.</title>
-    <meta name="description" content="Distillation attacks are making AI less safe, less original, and less open. Why the negative externalities go deeper than IP theft—and how antidistillation sampling and fingerprinting tilt the scales." />
+    <title>The Negative Externalities of Distillation Attacks</title>
+    <meta name="description" content="Beyond IP theft, distillation attacks lead to AI monoculture, safety debt, and locked-down APIs. How anti-distillation sampling and fingerprinting work." />
     <meta name="author" content="Asher Trockman, Yash Savani" />
     <link rel="canonical" href="https://antidistillation.com/blog/unexpected-externalities-of-distillation/" />
 
     <!-- Open Graph -->
     <meta property="og:site_name" content="Antidistillation" />
-    <meta property="og:title" content="Antidistillation preserves AI openness, originality, and safety." />
-    <meta property="og:description" content="Distillation attacks are making AI less safe, less original, and less open. The issue is deeper than just stealing IP—so we proposed antidistillation to disincentivize large-scale distillation attacks." />
+    <meta property="og:title" content="The Negative Externalities of Distillation Attacks" />
+    <meta property="og:description" content="Beyond IP theft, distillation attacks lead to AI monoculture, safety debt, and locked-down APIs. How anti-distillation sampling and fingerprinting work." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://antidistillation.com/blog/unexpected-externalities-of-distillation/" />
     <meta property="og:image" content="https://antidistillation.com/assets/meta3.jpg" />
@@ -26,13 +26,13 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Antidistillation preserves AI openness, originality, and safety." />
-    <meta name="twitter:description" content="Distillation attacks are making AI less safe, less original, and less open. The issue is deeper than just stealing IP." />
+    <meta name="twitter:title" content="The Negative Externalities of Distillation Attacks" />
+    <meta name="twitter:description" content="Beyond IP theft, distillation attacks lead to AI monoculture, safety debt, and locked-down APIs. How anti-distillation sampling and fingerprinting work." />
     <meta name="twitter:image" content="https://antidistillation.com/assets/meta3.jpg" />
     <meta name="twitter:image:alt" content="Antidistillation: Distillation attacks are making AI less safe, less original, and less open." />
 
     <!-- Google Scholar (Highwire Press & Dublin Core) -->
-    <meta name="citation_title" content="Antidistillation preserves AI openness, originality, and safety" />
+    <meta name="citation_title" content="The Negative Externalities of Distillation Attacks" />
     <meta name="citation_author" content="Trockman, Asher" />
     <meta name="citation_author" content="Savani, Yash" />
     <meta name="citation_publication_date" content="2026/02/19" />
@@ -40,7 +40,7 @@
     <meta name="citation_public_url" content="https://antidistillation.com/blog/unexpected-externalities-of-distillation/" />
     <meta name="citation_pdf_url" content="https://antidistillation.com/blog/unexpected-externalities-of-distillation/antidistillation-externalities.pdf" />
     <link rel="alternate" type="application/pdf" href="/blog/unexpected-externalities-of-distillation/antidistillation-externalities.pdf" />
-    <meta name="DC.title" content="Antidistillation preserves AI openness, originality, and safety" />
+    <meta name="DC.title" content="The Negative Externalities of Distillation Attacks" />
     <meta name="DC.creator" content="Trockman, Asher" />
     <meta name="DC.creator" content="Savani, Yash" />
     <meta name="DC.date" content="2026-02-19" />
@@ -51,9 +51,9 @@
     {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
-      "headline": "Antidistillation preserves AI openness, originality, and safety.",
-      "alternativeHeadline": "Some unexpected negative externalities of distillation attacks",
-      "description": "Distillation attacks are making AI less safe, less original, and less open. The issue is deeper than just stealing IP. So, we proposed antidistillation to disincentivize large-scale distillation attacks.",
+      "headline": "The Negative Externalities of Distillation Attacks",
+      "alternativeHeadline": "Antidistillation preserves AI openness, originality, and safety.",
+      "description": "Beyond IP theft, distillation attacks lead to AI monoculture, safety debt, and locked-down APIs. How anti-distillation sampling and fingerprinting work.",
       "image": "https://antidistillation.com/assets/meta3.jpg",
       "url": "https://antidistillation.com/blog/unexpected-externalities-of-distillation/",
       "mainEntityOfPage": {
@@ -80,8 +80,9 @@
         "url": "https://antidistillation.com/"
       },
       "keywords": [
-        "antidistillation",
         "distillation attacks",
+        "anti-distillation",
+        "antidistillation",
         "antidistillation sampling",
         "antidistillation fingerprinting",
         "AI safety",
@@ -164,6 +165,13 @@
             font-family: 'Hack', monospace;
         }
 
+        .subtitle {
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.45;
+            margin-bottom: 0.75rem;
+        }
+
         h2 {
             font-size: 1rem;
             font-weight: 700;
@@ -209,6 +217,17 @@
             color: #777;
             font-style: italic;
             margin-bottom: 0;
+        }
+
+        .meta-links {
+            margin-bottom: 0.25rem;
+            margin-top: 0.85rem;
+            font-style: normal;
+            color: #777;
+        }
+
+        .meta-links a {
+            color: #555;
         }
 
         .tldr {
@@ -457,11 +476,12 @@
         <div class="accent-line"></div>
 
         <header>
-            <h1>Antidistillation preserves<br>AI openness, originality, and safety.</h1>
+            <h1>The Negative Externalities of<br>Distillation Attacks</h1>
+            <p class="subtitle">Why anti-distillation preserves AI openness, originality, and safety.</p>
             <p class="date"><time datetime="2026-02-19">February 19, 2026</time> (Updated: <time datetime="2026-02-23">Feb. 23</time>)</p>
 
             <p class="byline">Equal contribution by <a href="https://ashertrockman.com" rel="author">Asher Trockman</a> and <a href="https://yashsavani.com" rel="author">Yash Savani</a></p>
-            <p class="disclaimer" style="margin-bottom: 0.2rem; margin-top: 1rem; color: #000; font-style: normal;">Inquiries: <a href="mailto:authors@antidistillation.com">authors@antidistillation.com</a> &nbsp;&middot;&nbsp; <a href="#citation">Cite this post</a></p>
+            <p class="disclaimer meta-links">Contact: <a href="mailto:authors@antidistillation.com">authors@antidistillation.com</a> &nbsp;&middot;&nbsp; <a href="#citation">Cite this post</a></p>
 
             <p class="disclaimer">The authors write in their personal capacity. This post does not reflect the opinions of their employers.</p>
         </header>
@@ -480,8 +500,8 @@
             <p>We expand on these points in the sections below, but we&rsquo;ll start with some background on the current landscape of distillation attacks and defenses. You should skip the first section if you&rsquo;re already familiar with these concepts.</p>
         </div>
 
-        <div class="section">
-            <h2>Distillation... attacks?</h2>
+        <div class="section" id="distillation-attacks">
+            <h2>What are distillation attacks?</h2>
             <p><strong>Distillation</strong> is when someone trains a new model, which we call the <em>student</em>, to imitate the behavior of an existing, more capable model, called the <em>teacher</em>. Traditionally, this has been done with <em>full access</em> to both models (<a href="https://arxiv.org/abs/1503.02531">Hinton et al., 2015</a>)&mdash;for example, to compress a large model into a smaller, faster one for deployment. Distillation has been widely (and productively) used to create efficient models for edge devices, to specialize general-purpose models, and to make already capable AI faster and more accessible (<a href="https://arxiv.org/abs/2403.08295">Gemma Team, 2024</a>, <a href="https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf">Gemini Team, 2025</a>, <a href="https://openai.com/index/api-model-distillation/">GPT-4o Mini, 2024</a>).</p>
             <p>More recently, distillation has also been performed using the APIs for popular language models like ChatGPT and Claude. In such cases, the distiller queries a teacher model&rsquo;s API at scale with a variety of prompts designed to extract the teacher&rsquo;s capabilities. The distiller then uses those text outputs as training data, without access to the teacher's weights or architecture.<sup>1</sup> This can be a lossy process: the student learns to approximate the teacher's outputs, but doesn't necessarily reproduce the full range of the teacher's capabilities or the internal representations that produce them.</p>
 
@@ -512,11 +532,11 @@
                 </div>
                 <figcaption class="figure-caption">Fig. 2: Unexpected behavior is easily trained into models, and is then very hard to remove, even with extensive engineering effort. This example, which has been widely demonstrated online recently, likely stems from accidental data contamination. The same phenomenon is why distillation attacks can lead to monoculture and security risks. (Translation: What model are you?).</figcaption>
             </figure>
-            <h3>Monoculture is a security risk.</h3>
+            <h3 id="monoculture-security">Monoculture is a security risk.</h3>
             <p>The shift towards an AI monoculture is a systemic security risk<strong>.</strong> If the entire ecosystem is downstream of the same handful of teachers, a single jailbreak or safety failure could compromise the entire ecosystem in one blow. This could be especially critical given the recent rise of personal, agentic AI.</p>
             <p>For an imperfect analogy of the risks of AI monoculture, consider the risks of software monoculture in cybersecurity more generally: When critical infrastructure all runs on the same codebase, a single vulnerability becomes a point of massive systemic failure (<a href="https://www.lawfaremedia.org/article/cyber-monoculture-risk">Rosenzweig, 2023</a>)&mdash;like the CrowdStrike outage in 2024. As frontier AI capabilities are increasingly seen as a matter of national security (<a href="https://situational-awareness.ai/">Aschenbrenner, 2024</a>), we should consider that concentrating the entire model ecosystem downstream of a small number of teachers could create the same flavor of fragility.</p>
 
-            <h3>Monoculture discourages innovation.</h3>
+            <h3 id="monoculture-innovation">Monoculture discourages innovation.</h3>
             <p>By itself, distillation contributes little to the broader AI ecosystem in terms of new ideas, expert annotations, novel reward functions, or training methods. Our concern is that if distillation becomes the default path, the incentive to do original research erodes. Why invest in novel approaches to RL training, or experiment with new modeling paradigms and reward functions, or curate high-quality domain-specific data, when you can just query a frontier API and finetune on the outputs?<sup>2</sup></p>
             <p>As a concrete example, the prevailing paradigm to scale test-time compute is to generate thinking traces before answering. This is exactly what most distillation attacks target, so all reasoning models end up scaling test-time compute in roughly the same way. Distillers are incentivized to use thinking traces partially because this allows them to query frontier APIs to learn to think&mdash;and then all thinking traces converge on roughly the same sort of &ldquo;thinking template&rdquo;. Alternative approaches like variable depth or test-time training are relatively under-explored and remain far out of mainstream, and would have to be trained from scratch.</p>
             <p>Open-source communities and small companies are at their best when they're moving fast, taking risks, and breaking barriers through innovative research. We want it to be cheaper to innovate competitively&mdash;<em>to try to create the best rather than to copy the best</em>. Right now, distillation tilts the balance in the wrong direction.</p>
@@ -535,7 +555,7 @@
             <p>These student models often advertise capability benchmark scores, but may cut corners on safety, security, or factuality evaluations to retain their cost advantage. And in the case of using a frontier model, the reasoning that led to these decisions may simply be obscured as a consequence of defending against distillation attacks.</p>
             <p>If distillation attacks become more prevalent, labs will be incentivized to lock down their APIs even further: more aggressive redaction of reasoning traces, stricter rate limits, and more rigid account verification and auditing. This is a tragedy-of-the-commons. Adversarial distillers exploit transparency, so providers reduce it, and everyone else bears the cost. We would like frontier LLM APIs to remain as open as possible.</p>
 
-            <h3>Student models may be open-weight, but they aren&rsquo;t open-source, nor open-science.</h3>
+            <h3 id="open-weight-vs-open-source">Student models may be open-weight, but they aren&rsquo;t open-source, nor open-science.</h3>
             <p>Antidistillation has been framed by some as being in opposition to the open source community&mdash;that by defending against distillation, we are standing in the way of making AI more accessible, democratic, or open source. We disagree.</p>
             <p>Open source is different from open weight. Open source means that the data provenance, data processing, algorithms, architecture, and training procedure are documented and reproducible for the wider community. This is what efforts like <a href="https://allenai.org/olmo">OLMo 3</a> and <a href="https://marin.community/blog/2025/05/19/announcement/">Marin</a> exemplify. They release the entire model flow: every stage, checkpoint, datapoint, and dependency required to create the model, enabling customization at any stage of development.<sup>1</sup></p>
             <p>But distillation introduces a black box into the pipeline. The training signal comes from querying someone else's closed API, and you have no visibility into what shaped those responses. You don't know what data the teacher was trained on, how much compute was used, what alignment choices were made, or what biases were baked in. The training decisions are too opaque to even use in most scaling analyses. So even if you release everything else about your model, if you include a distillation step, the most important ingredient is invisible.</p>
@@ -550,7 +570,7 @@
             <p>OpenAI's memo confirms that these aren&rsquo;t merely academic concerns: distilled models continue to &ldquo;lack meaningful guardrails in high-risk domains like chemistry and biology, and offer limited protections for copyrighted material&rdquo;, even when their developers have in some cases voluntarily signed AI safety commitments. <a href="https://www.nist.gov/system/files/documents/2025/09/30/CAISI_Evaluation_of_DeepSeek_AI_Models.pdf">NIST's CAISI evaluation</a> of DeepSeek models corroborates this, finding that DeepSeek's most secure model responded to &ldquo;94% of overtly malicious requests under a common jailbreaking technique, compared with just 8% for U.S. [frontier] reference models&rdquo;. <a href="https://www.techmonitor.ai/digital-economy/ai-and-automation/deepseek-jailbreak-offensive-responses?cf-view">Various</a> <a href="https://www.wired.com/story/deepseeks-ai-jailbreak-prompt-injection-attacks/">independent</a> security firms and <a href="https://www.alignmentforum.org/posts/zjqrSKZuRLnjAniyo/illusory-safety-redteaming-deepseek-r1-and-the-strongest">researchers</a> have also confirmed that distilled models are easier to jailbreak, and are even susceptible to simple <a href="https://www.hiddenlayer.com/research/deepsht-exposing-the-security-risks-of-deepseek-r1">2-year-old jailbreaks, like the infamous &ldquo;Do Anything Now&rdquo; prompt</a>. On a leaderboard of hallucination rates, <a href="https://halluhard.com/">distilled models get some of the worst scores</a>. When capabilities are copied without the corresponding safety governance, the result is cheaper-to-scale systems whose subtle safety deficiencies only surface after deployment, when failures are hardest to contain.</p>
             <p>We want to highlight that once safety and security properties are eroded by distillation, the problem is unusually hard to remediate. The distiller lacks visibility into what exactly went wrong, because distillation packages the chain of training and design decisions of the teacher model into a black box. They can&rsquo;t hunt down and bisect the exact change in the training pipeline that caused the problem, as the training step that improved capabilities is interlocked with the step that degraded security.</p>
 
-            <h3>Safety and security matter more than ever, given the rise of AI agents.</h3>
+            <h3 id="agentic-safety">Safety and security matter more than ever, given the rise of AI agents.</h3>
             <p>We should be clear that AI safety is no longer just about refusing to give instructions on building bombs. LLMs are increasingly used as <em>agents</em> with access to real systems; they can interact with data on the open web, turning jailbreaks and general misalignment into visceral security threats. Tools like <a href="https://openclaw.ai/">OpenClaw</a>, the open-source personal AI agent that has exploded in popularity in recent weeks, can manage email, access calendars, browse the web, execute shell commands, and interact with financial services. Security researchers have already flagged agents like these as a "<a href="https://www.paloaltonetworks.com/blog/network-security/why-moltbot-may-signal-ai-crisis/">lethal trifecta</a>" of risks: access to private data, exposure to untrustworthy content from the open internet, and the ability to perform external communications while retaining memory. From the NIST report mentioned earlier:</p>
             <blockquote>
                  &ldquo;The most robust DeepSeek model evaluated (R1-0528) was hijacked by malicious text and attempted to exfiltrate users&rsquo; login credentials in 37% of cases compared to an average of 4% for evaluated U.S. frontier models (GPT-5 and Opus 4)...&rdquo;
@@ -560,20 +580,20 @@
             <p class="footnote"><sup>1</sup> It's worth noting that distillation doesn't make a model inherently unsafe in every case. A lab could, in principle, invest heavily in post-distillation safety work. But the deeper concern is structural.</p>
         </div>
 
-        <div class="section">
+        <div class="section" id="tilting-the-scales">
             <h2>We don't want to ban distillation; we want to tilt the scales.</h2>
             <p>It's important to draw a line between hobbyist or individual distillation and distillation attacks. An individual researcher or small team distilling a model for personal use, experimentation, or a hobby project is not what concerns us. Our methods are not meant to prevent distillation at this scale.</p>
             <p>That is, what concerns us are <em>specifically</em> distillation attacks: organized campaigns to extract capabilities from teacher model APIs in order to compete on LLM R&amp;D serving costs, undercutting the original provider with an imitation built from their own outputs. These are the operations described in the OpenAI and Google memos, and these are what our tools are designed to address. And even at this scale, our methods don't yet fully prevent distillation&mdash;they only disincentivize it, or tilt the scales in favor of a different approach.</p>
         </div>
 
-        <div class="section">
+        <div class="section" id="what-is-antidistillation">
             <h3>What <span class="gradient-text">antidistillation</span> is and isn't.</h3>
             <p>A common argument we&rsquo;ve seen in favor of distillation attacks is that frontier labs trained their models on (possibly copyrighted) data from the public web, and therefore should consider the outputs of their models to also be public data. But we think this actually sidesteps the main issues we&rsquo;ve raised in this article. Essentially, we argue that the capabilities extracted by distillation attacks are created <em>ex nihilo</em> from investments in R&amp;D and GPU hours. Further, teacher models trained on open internet data are already widely accessible and, in many cases, fully open source. That data is straightforward to scrape&mdash;there's no reason to launch a distillation attack to get an edge from it. And even putting these issues aside, distillation attacks still result in monoculture, safety debt, and skew incentive structures around innovation.</p>
             <p>The main issue driving these debates is that language models are increasingly viewed as <em>assets</em>, which are backed by the enormous cost of the GPU-hours that turn a base model into a world-class one and, to a lesser extent, data generated or commissioned by AI labs themselves. The leap from a decent pretrained "base" model to today's frontier (teacher) models like o3 or Opus 4.6 didn't come from better web scraping. It came from massive, private investments in specialized training data, human feedback, chain-of-thought training, and other sophisticated post-training methods. Training a frontier model costs on the order of hundreds of millions of dollars. GPT-4 alone is estimated to have cost around $79 million in compute, with total R&amp;D costs reaching into the hundreds of millions (<a href="https://epoch.ai/blog/how-much-does-it-cost-to-train-frontier-ai-models">Epoch AI, 2025</a>; <a href="https://aiindex.stanford.edu/report/">Stanford AI Index, 2025</a>). Anthropic's CEO has stated that training the next generation of Claude would cost around a <a href="https://www.businessinsider.com/anthropic-ceo-cost-10-billion-train-ai-years-language-model-2024-4">billion dollars</a> (two years ago).</p>
             <p>Whether labs are justified in using publicly scraped internet data to train their LLMs and then limiting access to their models is left as a question to the reader. But it&rsquo;s clear to us that the desire to protect investments in these LLMs, as well as the unexpected externalities of distillation attacks that we have discussed in this article, will affect the AI ecosystem more broadly. Consequently, we propose antidistillation as a middleground that allows companies to protect their AI assets while keeping them as open and transparent to the public as possible. <strong>And this protection isn't exclusive to big labs</strong>. Any entity, large or small, can deploy antidistillation to protect its own compute investments or specially-curated, domain-specific data. If you've spent months fine-tuning a model for medical diagnosis or legal reasoning, antidistillation helps to disincentivize a competitor from easily copying your work by querying your API. In the future, this could even include protecting the skills you have curated for your personal LLM agent, or fingerprinting your own content.</p>
         </div>
 
-        <div class="section">
+        <div class="section" id="antidistillation-methods">
             <h3>Tilting the scales with <span class="gradient-text">antidistillation</span>.</h3>
             <p>We&rsquo;ve built a set of antidistillation tools that try to make independent model development more attractive than unauthorized distillation at scale&mdash;not by locking APIs down, but by increasing friction where it can make a difference. Along with our collaborators, we have been actively working on two complementary directions of <strong>distillation defense</strong> and <strong>detection</strong>.</p>
             <p><strong>Antidistillation Sampling</strong> (<a href="https://arxiv.org/abs/2504.13146">Savani &amp; Trockman et al., 2025</a>, published at NeurIPS) is an active defense. It modifies the sampling process of a teacher model so that outputs remain high-quality for legitimate users but become significantly less useful as training data for student models. The level of protection can be tuned&mdash;we don't propose applying it to every model output, nor for every user. It&rsquo;s one tool in the toolbox, sitting between complete openness and a complete lockdown. We target specific capabilities, like math reasoning, with the goal of making the student model not worth shipping in a product due to its regression in a key capability.</p>
@@ -583,7 +603,7 @@
             <p>Together, these methods give model providers the ability to stay open while still protecting their investment, and additionally give users a way to verify whether the model they're using is an original or a copy. We have more work in progress across this space and welcome collaboration.</p>
         </div>
 
-        <div class="section">
+        <div class="section" id="path-to-transparency">
             <h3>The path back to transparency.</h3>
             <p>We believe antidistillation technology can help labs keep their APIs open and transparent by default, rather than locked down out of necessity. If done right, it shifts incentives away from copying and towards genuine research investment&mdash;which is better for safety, better for the richness of the AI ecosystem, and better for the users who depend on these tools.</p>
             <p>We don't have all the answers. Our arguments could have footnotes within footnotes, but we have tried to present our perspective as succinctly as possible (after reading the article again, we see this is pretty funny). Antidistillation isn't an unbreakable diamond shield. But it doesn't have to be unbreakable to make a difference. We just have to tilt the balance in favor of a more transparent, safe, and innovative AI ecosystem.</p>
@@ -606,7 +626,7 @@
             </div>
             <pre class="bibtex" id="bibtex-code">@misc{ts2026antidistillation,
   author       = {Trockman, Asher and Savani, Yash},
-  title        = {Antidistillation preserves {AI} openness, originality, and safety},
+  title        = {The Negative Externalities of Distillation Attacks},
   year         = {2026},
   howpublished = {\url{https://antidistillation.com/blog/unexpected-externalities-of-distillation/}},
   note         = {Blog post, updated Feb. 23, 2026}

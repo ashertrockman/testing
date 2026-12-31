@@ -203,8 +203,20 @@
             padding-bottom: 1px;
             transition: border-color 0.2s;
         }
-        .actions a:hover {
+        .actions a:hover, .followup a:hover {
             border-bottom: 1px solid #15B38C;
+        }
+        .followup {
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .followup a {
+            color: black;
+            text-decoration: none;
+            border-bottom: 1px dotted #4D6BFE;
+            padding-bottom: 1px;
+            transition: border-color 0.2s;
         }
         @media (max-width: 768px) {
             .paper-title {
@@ -256,7 +268,7 @@
         </div>
 
         <nav class="actions" aria-label="Featured post">
-            <strong><span class="gradient-text">New:</span> <a href="/blog/unexpected-externalities-of-distillation/">Some unexpected negative externalities of distillation attacks</a></strong>
+            <strong><span class="gradient-text">Essay:</span> <a href="/blog/unexpected-externalities-of-distillation/">The Negative Externalities of Distillation Attacks</a></strong>
         </nav>
         <nav class="actions" aria-label="Paper resources">
             <div class="bb"><a href="/traces/">View traces</a></div>
@@ -270,6 +282,9 @@
                 Frontier models that generate extended reasoning traces inadvertently produce rich token sequences that can facilitate model distillation. Recognizing this vulnerability, model owners may seek sampling strategies that limit the effectiveness of distillation without compromising model performance. <i>Antidistillation sampling</i> provides exactly this capability. By strategically modifying a model's next-token probability distribution, antidistillation sampling poisons reasoning traces, rendering them significantly less effective for distillation while preserving the model's practical utility.
             </p>
         </section>
+        <p class="followup">
+            Also check out our follow-up work: <a href="https://arxiv.org/abs/2602.03812">Antidistillation Fingerprinting</a>.
+        </p>
         <footer class="eq">
             📉 <i>Denotes equal contribution</i>
         </footer>
